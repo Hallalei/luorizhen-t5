@@ -1,0 +1,7 @@
+build/
+core/gen/
+host-t5/.build/
+host-t5/dist/
+sdk/
+.DS_Store
+references/

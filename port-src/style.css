@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #18100a;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: none;
+}
+
+#wrap {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #18100a;
+}
+
+#screen {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #18100a;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+  -ms-interpolation-mode: nearest-neighbor;
+  cursor: pointer;
+}
+
+.df-input {
+  position: absolute;
+  z-index: 10;
+  margin: 0;
+  border: 2px solid #6c4932;
+  outline: 0;
+  padding: 0 6px;
+  border-radius: 3px;
+  background: #fbf3e4;
+  color: #36261a;
+  font-family: LZPixel, "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-user-select: text;
+  user-select: text;
+}
